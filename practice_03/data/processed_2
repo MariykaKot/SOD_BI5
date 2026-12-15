@@ -1,0 +1,9 @@
+{
+  "source_file": "citibike_202401_teaching_raw.csv",
+  "rows_raw": 251381,
+  "rows_clean": 250631,
+  "ride_id_unique": true,
+  "start_location_missing": 170,
+  "end_location_missing": 752,
+  "long_rides_over_24h": 80
+}
