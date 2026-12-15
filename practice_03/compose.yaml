@@ -1,0 +1,8 @@
+services:
+  cleaner:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    volumes:
+      - ./data:/app/data
+    command: ["python", "src/clean.py"]
